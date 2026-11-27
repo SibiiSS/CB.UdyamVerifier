@@ -25,4 +25,4 @@ pillow
 
 ### Alternative
 
-An alternative approach, instead of running the code. One can download the .exe file, And execution it (for those who are unfamiliar with in running python).
+An alternative approach, instead of running the code. One can download the .exe file, And execution it (for those who are unfamiliar with running python).
